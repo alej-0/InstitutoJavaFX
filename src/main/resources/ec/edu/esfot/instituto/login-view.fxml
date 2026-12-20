@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox alignment="CENTER" spacing="12" prefWidth="400" prefHeight="380"
+      xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="ec.edu.esfot.instituto.controladores.LoginController">
+    <padding><Insets top="30" right="40" bottom="30" left="40"/></padding>
+    <Label text="Instituto ESFOT" style="-fx-font-size: 24px; -fx-font-weight: bold;"/>
+    <Label text="Inicio de sesión"/>
+    <TextField fx:id="txtUsuario" promptText="Usuario"/>
+    <PasswordField fx:id="txtClave" promptText="Contraseña"/>
+    <HBox alignment="CENTER" spacing="10">
+        <Button text="Ingresar" onAction="#ingresar" defaultButton="true"/>
+        <Button text="Limpiar" onAction="#limpiar"/>
+    </HBox>
+    <Label fx:id="lblMensaje" wrapText="true" style="-fx-text-fill: red;"/>
+</VBox>
